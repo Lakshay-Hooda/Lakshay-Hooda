@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" width="100%" alt="Lakshay Hooda: Cyber Security, AI/ML and Backend Development" />
+<img src="assets/banner.svg" width="100%" alt="Lakshay Hooda: Cyber Security, AI/ML and Backend Development" />
 
 <br/>
 

@@ -105,7 +105,7 @@ A real-time computer vision app that translates American Sign Language into Engl
 
 <img src="https://streak-stats.demolab.com/?user=Lakshay-Hooda&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Lakshay-Hooda&bg_color=1a1b27&color=70a5fd&line=3d59a1&point=70a5fd&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+
 
 <br/><br/>
 
